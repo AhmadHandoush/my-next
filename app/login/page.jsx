@@ -190,7 +190,7 @@ export default function LoginPage() {
               </p>
             ) : (
               <div className="w-full flex justify-center">
-                {/* <div ref={googleButtonRef} className="min-h-10" /> */}
+                <div ref={googleButtonRef} className="min-h-10" />
               </div>
             )}
             {process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID && !isGoogleReady && (
